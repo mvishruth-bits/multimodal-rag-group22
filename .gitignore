@@ -14,6 +14,12 @@ venv/
 data/cache/
 data/index/
 models/
+# downloaded by scripts/build_corpus.py (corpus/rag100_manifest.csv is committed, the documents are not)
+corpus/annual-reports/
+corpus/investor-presentations/
+corpus/rbi-policy-documents/
+corpus/financial-literacy/
+*.part
 *.gguf
 *.safetensors
 *.bin
